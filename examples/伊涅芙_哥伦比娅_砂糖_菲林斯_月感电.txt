@@ -1,0 +1,8 @@
+// ============ 伊涅芙 / 哥伦比娅 / 砂糖 / 菲林斯（月感电） ============
+// 描述：伊涅芙 e,q → 哥伦比娅 e,q → 砂糖 attack,e → 菲林斯 E,E,A,Q → 普攻 2 秒 + 冲刺 → e(wait),q → 普攻 2 秒 + 冲刺
+// 说明：attack(2) = 持续普攻约 2 秒（不是 2 下），需要 3 下就实测后改数字；dash 默认约 0.2 秒；e(wait) 等战技冷却好后自动放第二段北国枪阵
+// 用法：复制到 BetterGI 的 User\AutoFight\ 目录，在「选择战斗策略」下拉里选中即可
+伊涅芙 e,q
+哥伦比娅 e,q
+砂糖 attack,e
+菲林斯 e,e,attack,q,attack(2),dash,e(wait),q,attack(2),dash
